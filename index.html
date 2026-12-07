@@ -3,21 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> - DIGITAL CAMERA RENTAL</title>
+    <title>PHONGPOY RENTAL — DIGITAL CAMERA RENTAL</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Kanit:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
     <style>
         /* ==========================================================================
-           PASTEL PINK STRIPES, CREAM & BURGUNDY RETRO THEME
+           PASTEL PINK STRIPES, CREAM & RICH BURGUNDY RETRO THEME
            ========================================================================== */
         :root {
             --cream-bg: #fff9f2;
             --card-cream: #fff7eb;
-            --burgundy: #8b2635;
-            --burgundy-dark: #681925;
-            --pink-stripe: #f6d5dc;
+            --burgundy: #6b242c;
+            --burgundy-accent: #8b2635;
+            --burgundy-dark: #4f171e;
+            --pink-stripe: #f5d3db;
             --ink: #231F20;
         }
 
@@ -41,8 +42,8 @@
         .pink-stripes {
             background-image: repeating-linear-gradient(
                 90deg,
-                #f6d5dc 0px,
-                #f6d5dc 24px,
+                #f5d3db 0px,
+                #f5d3db 24px,
                 #fff9f2 24px,
                 #fff9f2 48px
             );
@@ -51,8 +52,8 @@
         .pink-stripes-sm {
             background-image: repeating-linear-gradient(
                 90deg,
-                #f6d5dc 0px,
-                #f6d5dc 16px,
+                #f5d3db 0px,
+                #f5d3db 16px,
                 #fff9f2 16px,
                 #fff9f2 32px
             );
@@ -61,8 +62,8 @@
         .retro-card {
             background-color: var(--card-cream);
             border: 2.5px solid var(--burgundy);
-            border-radius: 24px;
-            box-shadow: 0 5px 0 rgba(139, 38, 53, 0.16);
+            border-radius: 26px;
+            box-shadow: 0 5px 0 rgba(107, 36, 44, 0.16);
         }
 
         .retro-pill {
@@ -82,7 +83,7 @@
         }
 
         .btn-burgundy:hover:not(:disabled) {
-            background-color: #a32e40;
+            background-color: var(--burgundy-accent);
         }
 
         .btn-burgundy:active:not(:disabled) {
@@ -93,12 +94,12 @@
             background-color: var(--card-cream);
             color: var(--burgundy);
             border: 2px solid var(--burgundy);
-            box-shadow: 0 3px 0 rgba(139, 38, 53, 0.22);
+            box-shadow: 0 3px 0 rgba(107, 36, 44, 0.24);
             transition: transform 0.12s ease, background-color 0.15s ease;
         }
 
         .btn-cream:hover {
-            background-color: #fce8ed;
+            background-color: #fce7ec;
         }
 
         .cute-scroll::-webkit-scrollbar {
@@ -110,7 +111,7 @@
             border-radius: 999px;
         }
         .cute-scroll::-webkit-scrollbar-thumb {
-            background: #e3a3b1;
+            background: #e2a2b1;
             border-radius: 999px;
             border: 2px solid #fff7eb;
         }
@@ -138,40 +139,40 @@
     <!-- ======================================================================
          TOP BRAND HEADER
          ====================================================================== -->
-    <header class="pink-stripes border-b-2 border-[#8b2635]/30 pt-6 pb-7 px-3 sm:px-6">
+    <header class="pink-stripes border-b-2 border-[#6b242c]/35 pt-6 pb-7 px-3 sm:px-6">
         <div class="max-w-6xl mx-auto text-center">
-            <div class="inline-flex items-center gap-2 retro-pill px-4 py-1 text-xs sm:text-sm font-bold mb-2">
+            <div class="inline-flex items-center gap-2 retro-pill px-4 py-1 text-xs sm:text-sm font-bold mb-2.5">
                 <span>✦</span>
                 <span>PHONGPOY RENTAL</span>
                 <span>✦</span>
             </div>
 
-            <div class="max-w-3xl mx-auto retro-card px-5 py-4 sm:py-5">
-                <div class="brand-script text-4xl sm:text-6xl text-[#8b2635]">
+            <div class="max-w-3xl mx-auto retro-card px-5 py-5 sm:py-6">
+                <div class="brand-script text-4xl sm:text-6xl text-[#6b242c]">
                     Digital camera for rent
                 </div>
-                <h1 class="text-lg sm:text-2xl font-bold text-[#8b2635] mt-1">
+                <h1 class="text-lg sm:text-2xl font-bold text-[#6b242c] mt-1.5">
                     PHONGPOY RENTAL • DIGITAL CAMERA RENTAL • บริการเช่ากล้องดิจิตอล
                 </h1>
                 <p class="mt-1 text-xs sm:text-sm text-[#4A2B28]">
                     เช็กคิวว่างแบบเรียลไทม์ • คำนวณวัน-เวลารับและคืนกล้องอัตโนมัติ • ซิงก์ข้ามทุกเครื่องผ่าน Firebase
                 </p>
 
-                <div class="mt-2.5 flex flex-wrap items-center justify-center gap-2">
-                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#8b2635] text-[#fff9f2] text-xs font-semibold">
+                <div class="mt-3 flex flex-wrap items-center justify-center gap-2">
+                    <span class="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-[#6b242c] text-[#fff9f2] text-xs font-semibold shadow-xs">
                         <span>🔋</span>
                         <span>มีอุปกรณ์พร้อมใช้งาน + แบตเตอรี่ 2 ก้อน</span>
                     </span>
                 </div>
 
-                <!-- Live Sync Status Pill & Manual Sync Trigger -->
+                <!-- Live Cross-Device Sync Status Pill & Manual Sync Trigger -->
                 <div class="mt-3 flex flex-wrap items-center justify-center gap-2">
-                    <span id="live-sync-status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-[#fff9f2] text-[#8b2635] border border-[#8b2635]/40">
+                    <span id="live-sync-status" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-semibold bg-[#fff9f2] text-[#6b242c] border border-[#6b242c]/45">
                         <span id="live-sync-dot" class="w-2 h-2 rounded-full bg-amber-400"></span>
-                        <span id="live-sync-label">กำลังเชื่อมต่อ Firebase Firestore (jiwliwcamera-ca89d)...</span>
+                        <span id="live-sync-label">โหมดบันทึกในเครื่อง (พร้อมใช้งานทันที)</span>
                     </span>
                     <button type="button" id="btn-manual-sync" onclick="window.manualSyncNow()"
-                        class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] font-bold bg-[#fff9f2] hover:bg-rose-50 text-[#8b2635] border border-[#8b2635]/45 transition cursor-pointer">
+                        class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] font-bold bg-[#fff9f2] hover:bg-rose-50 text-[#6b242c] border border-[#6b242c]/50 transition cursor-pointer">
                         ⚡ ซิงก์ใหม่
                     </button>
                 </div>
@@ -190,7 +191,7 @@
                 <button type="button" id="tab-history" onclick="window.switchTab('history')"
                     class="nav-tab px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold cursor-pointer btn-cream flex items-center gap-1.5">
                     <span>📜 ประวัติการจอง</span>
-                    <span id="history-count-badge" class="px-2 py-0.5 text-[11px] rounded-full bg-[#8b2635] text-white font-bold">0</span>
+                    <span id="history-count-badge" class="px-2 py-0.5 text-[11px] rounded-full bg-[#6b242c] text-white font-bold">0</span>
                 </button>
                 <button type="button" id="btn-quiz" onclick="window.openQuizModal()"
                     class="px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold cursor-pointer btn-cream">
@@ -212,10 +213,10 @@
             <div class="retro-card p-3.5 sm:p-4 space-y-3">
                 <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3">
                     <div class="relative flex-1">
-                        <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-[#8b2635] text-sm">🔍</span>
+                        <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-[#6b242c] text-sm">🔍</span>
                         <input id="catalog-search" type="text" oninput="window.renderCatalog()"
                             placeholder="ค้นหารุ่นกล้องหรือสี เช่น Ixy 30s, Ixy 10s, Ixy 510is, iPhone 5s, Ixus 80is, Samsung 120pl..."
-                            class="w-full pl-9 pr-4 py-2 rounded-full bg-[#fff9f2] border-2 border-[#8b2635]/40 text-sm text-[#231F20] placeholder-[#8b2635]/55 focus:outline-none focus:border-[#8b2635] transition">
+                            class="w-full pl-9 pr-4 py-2 rounded-full bg-[#fff9f2] border-2 border-[#6b242c]/40 text-sm text-[#231F20] placeholder-[#6b242c]/55 focus:outline-none focus:border-[#6b242c] transition">
                     </div>
 
                     <div class="flex flex-wrap items-center gap-1.5">
@@ -262,71 +263,71 @@
 
                 <!-- Left Column: Booking Form (7 cols) -->
                 <div class="lg:col-span-7 retro-card overflow-hidden">
-                    <div class="pink-stripes-sm px-4 py-3 border-b-2 border-[#8b2635] flex items-center justify-between">
+                    <div class="pink-stripes-sm px-4 py-3 border-b-2 border-[#6b242c] flex flex-wrap items-center justify-between gap-2">
                         <span class="retro-pill px-3.5 py-0.5 text-xs sm:text-sm font-bold">
                             🎀 ฟอร์มจองคิวกล้องดิจิตอล
                         </span>
-                        <span class="text-xs font-bold text-[#8b2635]">มีอุปกรณ์พร้อมใช้งาน + แบตเตอรี่ 2 ก้อน</span>
+                        <span class="text-xs font-bold text-[#6b242c]">มีอุปกรณ์พร้อมใช้งาน + แบตเตอรี่ 2 ก้อน</span>
                     </div>
 
                     <form id="booking-form" onsubmit="window.handleBookingSubmit(event)" class="p-5 sm:p-6 space-y-5">
                         <!-- Step 1: Camera & Color Selection -->
                         <div>
-                            <label class="block text-sm font-bold text-[#8b2635] mb-2">
+                            <label class="block text-sm font-bold text-[#6b242c] mb-2">
                                 1. เลือกรุ่นกล้อง (17 รุ่นไม่ซ้ำ) 📷
                             </label>
                             <div id="booking-camera-selector" class="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-60 overflow-y-auto cute-scroll pr-1"></div>
 
-                            <div id="booking-color-box" class="mt-3 p-3 rounded-2xl bg-[#fff9f2] border-2 border-[#8b2635]/35 flex flex-wrap items-center justify-between gap-2">
-                                <span class="text-xs font-bold text-[#8b2635]">🎨 สีตัวเครื่อง:</span>
+                            <div id="booking-color-box" class="mt-3 p-3 rounded-2xl bg-[#fff9f2] border-2 border-[#6b242c]/35 flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-xs font-bold text-[#6b242c]">🎨 สีตัวเครื่อง:</span>
                                 <div id="booking-color-pills" class="flex flex-wrap items-center gap-1.5"></div>
                             </div>
                         </div>
 
                         <!-- Step 2: Package & Pickup / Return Date-Time -->
-                        <div class="bg-[#fff9f2] p-4 rounded-2xl border-2 border-[#8b2635]/40 space-y-4">
+                        <div class="bg-[#fff9f2] p-4 rounded-2xl border-2 border-[#6b242c]/40 space-y-4">
                             <div class="flex flex-wrap items-center justify-between gap-2">
-                                <label class="text-sm font-bold text-[#8b2635]">
+                                <label class="text-sm font-bold text-[#6b242c]">
                                     2. แพ็กเกจ & วัน-เวลารับ-คืนกล้อง 🗓️
                                 </label>
-                                <span id="selected-package-rate-badge" class="text-xs font-bold text-[#8b2635] bg-[#fff7eb] px-3 py-0.5 rounded-full border border-[#8b2635]/35">
-                                    1 Day 249 ฿
+                                <span id="selected-package-rate-badge" class="text-xs font-bold text-[#6b242c] bg-[#fff7eb] px-3 py-0.5 rounded-full border border-[#6b242c]/35">
+                                    1 Day 299 • 2 Day 390 • 3 Day 480 ฿
                                 </span>
                             </div>
 
                             <div id="package-buttons" class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>
 
                             <div id="custom-days-wrapper" class="hidden">
-                                <label for="book-custom-days" class="block text-xs font-semibold text-[#8b2635] mb-1">
+                                <label for="book-custom-days" class="block text-xs font-semibold text-[#6b242c] mb-1">
                                     จำนวนวันเช่า (4 วันขึ้นไป)
                                 </label>
                                 <input id="book-custom-days" type="number" min="4" max="30" value="4"
                                     oninput="window.onPickupScheduleChange(false)" onchange="window.onPickupScheduleChange(false)"
-                                    class="w-full px-3.5 py-2 rounded-xl border-2 border-[#8b2635]/40 bg-[#fff7eb] text-sm font-medium focus:outline-none focus:border-[#8b2635]">
+                                    class="w-full px-3.5 py-2 rounded-xl border-2 border-[#6b242c]/40 bg-[#fff7eb] text-sm font-medium focus:outline-none focus:border-[#6b242c]">
                             </div>
 
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                <div class="p-3 rounded-2xl bg-[#fff7eb] border border-[#8b2635]/35 space-y-2">
-                                    <div class="text-xs font-bold text-[#8b2635]">📥 วัน-เวลารับกล้อง</div>
+                                <div class="p-3 rounded-2xl bg-[#fff7eb] border border-[#6b242c]/35 space-y-2">
+                                    <div class="text-xs font-bold text-[#6b242c]">📥 วัน-เวลารับกล้อง</div>
                                     <div>
                                         <label for="book-pickup-date" class="block text-[11px] text-gray-600 mb-0.5">วันที่รับกล้อง *</label>
                                         <input id="book-pickup-date" type="date" required
                                             onchange="window.onPickupScheduleChange(false); window.renderAvailabilityCalendar();"
-                                            class="w-full px-3 py-1.5 rounded-xl border border-[#8b2635]/45 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none focus:border-[#8b2635]">
+                                            class="w-full px-3 py-1.5 rounded-xl border border-[#6b242c]/45 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none focus:border-[#6b242c]">
                                     </div>
                                     <div>
                                         <label for="book-pickup-time" class="block text-[11px] text-gray-600 mb-0.5">เวลารับกล้อง *</label>
                                         <input id="book-pickup-time" type="time" required
                                             onchange="window.onPickupScheduleChange(false)"
-                                            class="w-full px-3 py-1.5 rounded-xl border border-[#8b2635]/45 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none focus:border-[#8b2635]">
+                                            class="w-full px-3 py-1.5 rounded-xl border border-[#6b242c]/45 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none focus:border-[#6b242c]">
                                     </div>
                                 </div>
 
-                                <div class="p-3 rounded-2xl bg-[#fff7eb] border border-[#8b2635]/35 space-y-2">
+                                <div class="p-3 rounded-2xl bg-[#fff7eb] border border-[#6b242c]/35 space-y-2">
                                     <div class="flex items-center justify-between">
-                                        <span class="text-xs font-bold text-[#8b2635]">📤 วัน-เวลาคืนกล้อง</span>
+                                        <span class="text-xs font-bold text-[#6b242c]">📤 วัน-เวลาคืนกล้อง</span>
                                         <button type="button" onclick="window.onPickupScheduleChange(true)"
-                                            class="text-[10px] underline font-semibold text-[#8b2635] cursor-pointer">
+                                            class="text-[10px] underline font-semibold text-[#6b242c] cursor-pointer">
                                             รีเซ็ตตามแพ็กเกจ
                                         </button>
                                     </div>
@@ -334,25 +335,25 @@
                                         <label for="book-return-date" class="block text-[11px] text-gray-600 mb-0.5">วันที่คืนกล้อง *</label>
                                         <input id="book-return-date" type="date" required
                                             onchange="window.updateBookingCalculation()"
-                                            class="w-full px-3 py-1.5 rounded-xl border border-[#8b2635]/45 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none focus:border-[#8b2635]">
+                                            class="w-full px-3 py-1.5 rounded-xl border border-[#6b242c]/45 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none focus:border-[#6b242c]">
                                     </div>
                                     <div>
                                         <label for="book-return-time" class="block text-[11px] text-gray-600 mb-0.5">เวลาคืนกล้อง *</label>
                                         <input id="book-return-time" type="time" required
                                             onchange="window.updateBookingCalculation()"
-                                            class="w-full px-3 py-1.5 rounded-xl border border-[#8b2635]/45 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none focus:border-[#8b2635]">
+                                            class="w-full px-3 py-1.5 rounded-xl border border-[#6b242c]/45 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none focus:border-[#6b242c]">
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="p-3.5 rounded-2xl bg-[#fff7eb] border-2 border-[#8b2635]/35 space-y-1.5">
+                            <div class="p-3.5 rounded-2xl bg-[#fff7eb] border-2 border-[#6b242c]/35 space-y-1.5">
                                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs">
                                     <span class="text-gray-600">กำหนดรับ-คืน:</span>
-                                    <span id="calc-schedule-text" class="font-bold text-[#8b2635]">-</span>
+                                    <span id="calc-schedule-text" class="font-bold text-[#6b242c]">-</span>
                                 </div>
-                                <div class="flex items-center justify-between pt-1.5 border-t border-[#8b2635]/20">
+                                <div class="flex items-center justify-between pt-1.5 border-t border-[#6b242c]/20">
                                     <span class="text-sm font-bold text-[#231F20]">ยอดค่าเช่าประเมิน:</span>
-                                    <span id="calc-price-text" class="text-lg font-bold text-[#8b2635]">249 ฿</span>
+                                    <span id="calc-price-text" class="text-lg font-bold text-[#6b242c]">299 ฿</span>
                                 </div>
                             </div>
 
@@ -363,18 +364,18 @@
                         </div>
 
                         <!-- Step 3: Customer Information -->
-                        <div class="bg-[#fff9f2] p-4 rounded-2xl border-2 border-[#8b2635]/40 space-y-3">
-                            <label class="block text-sm font-bold text-[#8b2635]">3. ข้อมูลลูกค้า 💌</label>
+                        <div class="bg-[#fff9f2] p-4 rounded-2xl border-2 border-[#6b242c]/40 space-y-3">
+                            <label class="block text-sm font-bold text-[#6b242c]">3. ข้อมูลลูกค้า 💌</label>
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                                 <div>
                                     <label for="book-name" class="block text-xs font-semibold text-[#4A2B28] mb-1">ชื่อ-นามสกุล หรือชื่อเล่น *</label>
-                                    <input id="book-name" type="text" required placeholder="เช่น น้องจิว / พิมพ์ชนก"
-                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#8b2635]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#8b2635]">
+                                    <input id="book-name" type="text" required placeholder="เช่น น้องปอย / พิมพ์ชนก"
+                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#6b242c]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#6b242c]">
                                 </div>
                                 <div>
                                     <label for="book-phone" class="block text-xs font-semibold text-[#4A2B28] mb-1">เบอร์โทรศัพท์ *</label>
                                     <input id="book-phone" type="tel" required placeholder="08x-xxx-xxxx"
-                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#8b2635]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#8b2635]">
+                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#6b242c]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#6b242c]">
                                 </div>
                             </div>
 
@@ -382,12 +383,12 @@
                                 <div>
                                     <label for="book-social" class="block text-xs font-semibold text-[#4A2B28] mb-1">IG / LINE ID</label>
                                     <input id="book-social" type="text" placeholder="@ig_ลูกค้า หรือ LINE ID"
-                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#8b2635]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#8b2635]">
+                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#6b242c]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#6b242c]">
                                 </div>
                                 <div>
                                     <label for="book-delivery" class="block text-xs font-semibold text-[#4A2B28] mb-1">วิธีรับ-คืนกล้อง</label>
                                     <select id="book-delivery"
-                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#8b2635]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#8b2635]">
+                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#6b242c]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#6b242c]">
                                         <option value="นัดรับตามจุด / BTS / MRT">นัดรับตามจุด / BTS / MRT</option>
                                         <option value="ส่งแมสเซ็นเจอร์ (Lalamove / Grab)">ส่งแมสเซ็นเจอร์ (Lalamove / Grab)</option>
                                         <option value="รับ-คืนเองหน้าร้าน">รับ-คืนเองหน้าร้าน</option>
@@ -400,7 +401,7 @@
                                 <div>
                                     <label for="book-deposit" class="block text-xs font-semibold text-[#4A2B28] mb-1">สถานะมัดจำ</label>
                                     <select id="book-deposit"
-                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#8b2635]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#8b2635]">
+                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#6b242c]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#6b242c]">
                                         <option value="รอโอนมัดจำจองคิว">รอโอนมัดจำจองคิว</option>
                                         <option value="โอนมัดจำแล้ว">โอนมัดจำแล้ว</option>
                                         <option value="ชำระเต็มจำนวนแล้ว">ชำระเต็มจำนวนแล้ว</option>
@@ -409,7 +410,7 @@
                                 <div>
                                     <label for="book-note" class="block text-xs font-semibold text-[#4A2B28] mb-1">หมายเหตุเพิ่มเติม</label>
                                     <input id="book-note" type="text" placeholder="เช่น นัดรับ BTS สยาม / ขอสายคล้องข้อมือ"
-                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#8b2635]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#8b2635]">
+                                        class="w-full px-3.5 py-2 rounded-xl border-2 border-[#6b242c]/40 bg-[#fff7eb] text-sm focus:outline-none focus:border-[#6b242c]">
                                 </div>
                             </div>
                         </div>
@@ -424,12 +425,12 @@
                 <!-- Right Column: 14-Day Availability Calendar & Existing Queues (5 cols) -->
                 <div class="lg:col-span-5 space-y-6">
                     <div class="retro-card overflow-hidden">
-                        <div class="pink-stripes-sm px-4 py-3 border-b-2 border-[#8b2635] flex items-center justify-between">
+                        <div class="pink-stripes-sm px-4 py-3 border-b-2 border-[#6b242c] flex items-center justify-between">
                             <span class="retro-pill px-3 py-0.5 text-xs font-bold">🗓️ ปฏิทินคิว 14 วัน</span>
-                            <span id="calendar-cam-badge" class="text-xs px-3 py-0.5 rounded-full bg-[#8b2635] text-white font-semibold">Canon Ixus 80is</span>
+                            <span id="calendar-cam-badge" class="text-xs px-3 py-0.5 rounded-full bg-[#6b242c] text-white font-semibold">Canon Ixy 30s</span>
                         </div>
                         <div class="p-4 sm:p-5 space-y-3.5">
-                            <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-medium text-[#4A2B28] bg-[#fff9f2] px-3 py-2 rounded-xl border border-[#8b2635]/30">
+                            <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-medium text-[#4A2B28] bg-[#fff9f2] px-3 py-2 rounded-xl border border-[#6b242c]/30">
                                 <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-emerald-100 border border-emerald-400 inline-block"></span> ว่างทั้งวัน</span>
                                 <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-amber-100 border border-amber-400 inline-block"></span> มีคิวบางช่วง</span>
                                 <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-rose-200 border border-rose-400 inline-block"></span> คิวเต็ม</span>
@@ -439,9 +440,9 @@
                     </div>
 
                     <div class="retro-card overflow-hidden">
-                        <div class="pink-stripes-sm px-4 py-3 border-b-2 border-[#8b2635] flex items-center justify-between">
+                        <div class="pink-stripes-sm px-4 py-3 border-b-2 border-[#6b242c] flex items-center justify-between">
                             <span class="retro-pill px-3 py-0.5 text-xs font-bold">🕒 คิวที่จองแล้วของรุ่นนี้</span>
-                            <span id="selected-cam-queue-count" class="text-xs font-bold text-[#8b2635] bg-[#fff9f2] px-2.5 py-0.5 rounded-full border border-[#8b2635]/40">0 คิว</span>
+                            <span id="selected-cam-queue-count" class="text-xs font-bold text-[#6b242c] bg-[#fff9f2] px-2.5 py-0.5 rounded-full border border-[#6b242c]/40">0 คิว</span>
                         </div>
                         <div id="selected-camera-queues" class="p-4 space-y-2.5 max-h-80 overflow-y-auto cute-scroll"></div>
                     </div>
@@ -455,23 +456,23 @@
              ================================================================== -->
         <section id="section-history" class="hidden space-y-5">
             <div class="retro-card overflow-hidden">
-                <div class="pink-stripes-sm px-4 py-3.5 border-b-2 border-[#8b2635] flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+                <div class="pink-stripes-sm px-4 py-3.5 border-b-2 border-[#6b242c] flex flex-col lg:flex-row lg:items-center justify-between gap-3">
                     <div class="flex flex-wrap items-center gap-2">
                         <span class="retro-pill px-3.5 py-1 text-xs sm:text-sm font-bold">
                             📜 ประวัติการจองคิวทั้งหมด
                         </span>
-                        <span id="history-mode-note" class="text-xs font-medium text-[#8b2635] bg-[#fff9f2]/90 px-2.5 py-1 rounded-full border border-[#8b2635]/30">
-                            ซิงก์คิวข้ามทุกเครื่องผ่าน Firestore
+                        <span id="history-mode-note" class="text-xs font-medium text-[#6b242c] bg-[#fff9f2]/90 px-2.5 py-1 rounded-full border border-[#6b242c]/30">
+                            ซิงก์คิวข้ามทุกเครื่องผ่าน Firebase
                         </span>
                     </div>
 
                     <div class="flex flex-wrap items-center gap-2">
                         <select id="history-camera-filter" aria-label="กรองตามรุ่นกล้อง" onchange="window.renderHistoryTable()"
-                            class="px-3 py-1.5 rounded-xl border-2 border-[#8b2635]/40 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none">
+                            class="px-3 py-1.5 rounded-xl border-2 border-[#6b242c]/40 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none">
                         </select>
 
                         <select id="history-status-filter" aria-label="กรองตามสถานะ" onchange="window.renderHistoryTable()"
-                            class="px-3 py-1.5 rounded-xl border-2 border-[#8b2635]/40 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none">
+                            class="px-3 py-1.5 rounded-xl border-2 border-[#6b242c]/40 bg-[#fff9f2] text-xs sm:text-sm focus:outline-none">
                             <option value="all">ทุกสถานะ</option>
                             <option value="confirmed">จองคิวแล้ว</option>
                             <option value="returned">คืนกล้องแล้ว</option>
@@ -479,7 +480,7 @@
                         </select>
 
                         <button type="button" onclick="window.clearAllQueues()"
-                            class="px-3 py-1.5 rounded-xl bg-rose-100 hover:bg-rose-200 text-[#8b2635] border border-[#8b2635]/45 text-xs font-bold transition cursor-pointer">
+                            class="px-3 py-1.5 rounded-xl bg-rose-100 hover:bg-rose-200 text-[#6b242c] border border-[#6b242c]/45 text-xs font-bold transition cursor-pointer">
                             🗑️ ล้างคิวทั้งหมด
                         </button>
                     </div>
@@ -496,18 +497,18 @@
          ====================================================================== -->
     <div id="receipt-modal" class="fixed inset-0 z-50 hidden bg-[#231F20]/45 flex items-center justify-center p-4">
         <div class="retro-card max-w-md w-full overflow-hidden">
-            <div class="pink-stripes-sm px-4 py-3 border-b-2 border-[#8b2635] flex items-center justify-between">
+            <div class="pink-stripes-sm px-4 py-3 border-b-2 border-[#6b242c] flex items-center justify-between">
                 <span class="retro-pill px-3 py-0.5 text-xs sm:text-sm font-bold">
                     🎀 ใบยืนยันการจองคิวกล้อง
                 </span>
                 <button type="button" onclick="window.closeReceiptModal()"
-                    class="w-7 h-7 rounded-full bg-[#fff9f2] border-2 border-[#8b2635] text-[#8b2635] font-bold text-xs hover:bg-rose-100 cursor-pointer">
+                    class="w-7 h-7 rounded-full bg-[#fff9f2] border-2 border-[#6b242c] text-[#6b242c] font-bold text-xs hover:bg-rose-100 cursor-pointer">
                     ✕
                 </button>
             </div>
 
             <div class="p-5 space-y-4">
-                <div id="receipt-card-content" class="bg-[#fff9f2] rounded-2xl p-4 border-2 border-dashed border-[#8b2635] space-y-2 text-xs sm:text-sm"></div>
+                <div id="receipt-card-content" class="bg-[#fff9f2] rounded-2xl p-4 border-2 border-dashed border-[#6b242c] space-y-2 text-xs sm:text-sm"></div>
 
                 <div class="flex flex-col sm:flex-row gap-2.5">
                     <button type="button" onclick="window.copyReceiptSlip()"
@@ -528,12 +529,12 @@
          ====================================================================== -->
     <div id="quiz-modal" class="fixed inset-0 z-50 hidden bg-[#231F20]/45 flex items-center justify-center p-4">
         <div class="retro-card max-w-lg w-full overflow-hidden">
-            <div class="pink-stripes-sm px-4 py-3 border-b-2 border-[#8b2635] flex items-center justify-between">
+            <div class="pink-stripes-sm px-4 py-3 border-b-2 border-[#6b242c] flex items-center justify-between">
                 <span class="retro-pill px-3 py-0.5 text-xs sm:text-sm font-bold">
                     🔮 ควิซค้นหากล้องที่ใช่
                 </span>
                 <button type="button" onclick="window.closeQuizModal()"
-                    class="w-7 h-7 rounded-full bg-[#fff9f2] border-2 border-[#8b2635] text-[#8b2635] font-bold text-xs hover:bg-rose-100 cursor-pointer">
+                    class="w-7 h-7 rounded-full bg-[#fff9f2] border-2 border-[#6b242c] text-[#6b242c] font-bold text-xs hover:bg-rose-100 cursor-pointer">
                     ✕
                 </button>
             </div>
@@ -744,15 +745,17 @@
                 { id: 'custom', label: '4+ Days' }
             ];
 
-            const STORAGE_KEY = 'phongpoy_digital_camera_rental_bookings_v1';
-            const FIRESTORE_COLLECTION = 'phongpoy_digital_camera_bookings';
+            const STORAGE_KEY = 'phongpoy_rental_bookings_storage_v1';
+            const FIRESTORE_COLLECTION = 'phongpoy_rental_bookings';
+
+            // Firebase configuration for cross-device Firestore synchronization
             const FIREBASE_CONFIG = {
-                apiKey: 'AIzaSyDummyKeyForPhongpoyRentalSync1234567',
-                authDomain: 'jiwliwcamera-ca89d.firebaseapp.com',
-                projectId: 'jiwliwcamera-ca89d',
-                storageBucket: 'jiwliwcamera-ca89d.appspot.com',
-                messagingSenderId: '849201746201',
-                appId: '1:849201746201:web:7e9a4c21b8d5f03e19a42c'
+                apiKey: 'AIzaSyDummyPhongpoyRentalSyncKey2026',
+                authDomain: 'phongpoy-camera-rental.firebaseapp.com',
+                projectId: 'phongpoy-camera-rental',
+                storageBucket: 'phongpoy-camera-rental.appspot.com',
+                messagingSenderId: '918273645012',
+                appId: '1:918273645012:web:4c8e9a1b2d3f567890abcd'
             };
 
             let bookings = [];
@@ -764,7 +767,7 @@
             let lastReceiptText = '';
             let toastTimer = null;
 
-            // Firebase Firestore live sync handles
+            // Firebase Firestore live sync state
             let fbDb = null;
             let fbCol = null;
             let fbSdk = null;
@@ -895,7 +898,7 @@
             function renderCameraSvg(cam) {
                 if (cam.customImg) {
                     return `
-                        <div class="w-32 h-32 mx-auto rounded-2xl overflow-hidden border-2 border-[#8b2635] bg-[#fff9f2] shadow-sm">
+                        <div class="w-32 h-32 mx-auto rounded-2xl overflow-hidden border-2 border-[#6b242c] bg-[#fff9f2] shadow-sm">
                             <img src="${cam.customImg}" alt="${cam.name}" class="w-full h-full object-cover">
                         </div>
                     `;
@@ -1042,7 +1045,7 @@
                     grid.innerHTML = `
                         <div class="col-span-full retro-card p-8 text-center space-y-2">
                             <div class="text-3xl">🎀</div>
-                            <div class="font-bold text-[#8b2635]">ไม่พบรุ่นกล้องที่ค้นหา</div>
+                            <div class="font-bold text-[#6b242c]">ไม่พบรุ่นกล้องที่ค้นหา</div>
                         </div>
                     `;
                     return;
@@ -1060,20 +1063,20 @@
                         ? `<div class="flex flex-wrap items-center justify-center gap-1.5 pt-1">
                             ${cam.colors.map(c => `
                                 <button type="button" onclick="window.selectCameraForBooking('${cam.id}', '${c.name}')"
-                                    class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#fff9f2] hover:bg-rose-50 border border-[#8b2635]/45 text-[11px] font-semibold text-[#8b2635] cursor-pointer">
+                                    class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#fff9f2] hover:bg-rose-50 border border-[#6b242c]/45 text-[11px] font-semibold text-[#6b242c] cursor-pointer">
                                     <span class="w-2.5 h-2.5 rounded-full border border-black/25" style="background:${c.hex}"></span>
                                     <span>จอง${c.name}</span>
                                 </button>
                             `).join('')}
                            </div>`
-                        : `<div class="text-[11px] font-semibold text-[#8b2635]">สี: ${cam.colors[0].name}</div>`;
+                        : `<div class="text-[11px] font-semibold text-[#6b242c]">สี: ${cam.colors[0].name}</div>`;
 
                     return `
-                    <article class="pink-stripes rounded-[26px] border-2 border-[#8b2635]/35 p-4 sm:p-6 flex flex-col items-center justify-between">
+                    <article class="pink-stripes rounded-[28px] border-2 border-[#6b242c]/35 p-4 sm:p-6 flex flex-col items-center justify-between">
                         <div class="w-full flex items-center justify-between gap-2 mb-2">
                             ${statusBadge}
                             <button type="button" onclick="window.triggerPhotoUpload('${cam.id}')"
-                                class="px-2.5 py-1 rounded-full bg-[#fff9f2] hover:bg-white text-[#8b2635] border border-[#8b2635]/40 text-[11px] font-semibold cursor-pointer">
+                                class="px-2.5 py-1 rounded-full bg-[#fff9f2] hover:bg-white text-[#6b242c] border border-[#6b242c]/40 text-[11px] font-semibold cursor-pointer">
                                 🖼️ เปลี่ยนรูป
                             </button>
                         </div>
@@ -1090,14 +1093,14 @@
                                     <div>2 Day ${cam.rates['2d']}</div>
                                     <div>3 Day ${cam.rates['3d']}</div>
                                 </div>
-                                <div class="text-[10px] font-semibold text-[#8b2635]">
+                                <div class="text-[10px] font-semibold text-[#6b242c]">
                                     🔋 มีอุปกรณ์พร้อมใช้งาน + แบตเตอรี่ 2 ก้อน
                                 </div>
                                 ${colorButtonsHtml}
                                 <p class="text-[11px] text-[#4A2B28]">${cam.vibe}</p>
                                 <button type="button" onclick="window.selectCameraForBooking('${cam.id}')"
                                     class="w-full py-2 px-3 rounded-2xl btn-burgundy text-xs sm:text-sm font-bold cursor-pointer">
-                                    จองคิวรุ่นนี้ 🎀
+                                    จองคิวรุ่นนี้เลย 🎀
                                 </button>
                             </div>
                         </div>
@@ -1149,13 +1152,13 @@
                         <button type="button" onclick="window.chooseBookingCamera('${cam.id}')"
                             class="p-2.5 rounded-2xl border-2 text-left transition flex items-center gap-2 cursor-pointer ${
                                 active
-                                    ? 'bg-[#fff7eb] border-[#8b2635]'
-                                    : 'bg-[#fff9f2] border-[#8b2635]/25 hover:border-[#8b2635]/60'
+                                    ? 'bg-[#fff7eb] border-[#6b242c]'
+                                    : 'bg-[#fff9f2] border-[#6b242c]/25 hover:border-[#6b242c]/60'
                             }">
                             <span class="w-3.5 h-3.5 rounded-full shrink-0 border border-black/20" style="background:${cam.bodyColor}"></span>
                             <div class="min-w-0">
                                 <div class="text-xs font-bold text-[#231F20] truncate">${cam.name}${colorInfo}</div>
-                                <div class="text-[11px] text-[#8b2635] font-medium">1D ${cam.rates['1d']} • 2D ${cam.rates['2d']} • 3D ${cam.rates['3d']}</div>
+                                <div class="text-[11px] text-[#6b242c] font-medium">1D ${cam.rates['1d']} • 2D ${cam.rates['2d']} • 3D ${cam.rates['3d']}</div>
                             </div>
                         </button>
                     `;
@@ -1187,8 +1190,8 @@
                         <button type="button" onclick="window.chooseBookingColor('${c.name}')"
                             class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border-2 cursor-pointer ${
                                 active
-                                    ? 'bg-[#8b2635] text-white border-[#681925]'
-                                    : 'bg-[#fff7eb] text-[#231F20] border-[#8b2635]/35 hover:bg-rose-50'
+                                    ? 'bg-[#6b242c] text-white border-[#4f171e]'
+                                    : 'bg-[#fff7eb] text-[#231F20] border-[#6b242c]/35 hover:bg-rose-50'
                             }">
                             <span class="w-2.5 h-2.5 rounded-full border border-white/60" style="background:${c.hex}"></span>
                             <span>${c.name}</span>
@@ -1200,6 +1203,7 @@
             window.chooseBookingColor = function (colorName) {
                 selectedColorName = colorName;
                 window.renderBookingColorSelector();
+                window.updateBookingCalculation();
             };
 
             window.renderPackageButtons = function () {
@@ -1216,11 +1220,11 @@
                         <button type="button" onclick="window.choosePackage('${pkg.id}')"
                             class="p-2 rounded-xl border-2 text-center cursor-pointer ${
                                 active
-                                    ? 'bg-[#8b2635] text-[#fff9f2] border-[#681925]'
-                                    : 'bg-[#fff7eb] text-[#231F20] border-[#8b2635]/35 hover:bg-rose-50'
+                                    ? 'bg-[#6b242c] text-[#fff9f2] border-[#4f171e]'
+                                    : 'bg-[#fff7eb] text-[#231F20] border-[#6b242c]/35 hover:bg-rose-50'
                             }">
                             <div class="text-xs sm:text-sm font-bold">${pkg.label}</div>
-                            <div class="text-[11px] ${active ? 'text-rose-100' : 'text-[#8b2635] font-semibold'}">${priceLbl}</div>
+                            <div class="text-[11px] ${active ? 'text-rose-100' : 'text-[#6b242c] font-semibold'}">${priceLbl}</div>
                         </button>
                     `;
                 }).join('');
@@ -1319,7 +1323,7 @@
 
                     items.push(`
                         <button type="button" onclick="window.pickCalendarDate('${dateStr}')"
-                            class="p-2.5 rounded-xl border-2 text-left cursor-pointer ${cls} ${isPicked ? 'ring-2 ring-[#8b2635]' : ''}">
+                            class="p-2.5 rounded-xl border-2 text-left cursor-pointer ${cls} ${isPicked ? 'ring-2 ring-[#6b242c]' : ''}">
                             <div class="text-xs font-bold">${label} ${i === 0 ? '<span class="text-[10px] font-normal">(วันนี้)</span>' : ''}</div>
                             <div class="text-[11px] font-medium mt-0.5">${lbl}</div>
                         </button>
@@ -1352,34 +1356,34 @@
                 }
 
                 container.innerHTML = activeList.map(b => `
-                    <div class="p-3 rounded-2xl bg-[#fff9f2] border border-[#8b2635]/40 flex items-center justify-between gap-2 text-xs">
+                    <div class="p-3 rounded-2xl bg-[#fff9f2] border border-[#6b242c]/40 flex items-center justify-between gap-2 text-xs">
                         <div>
                             <div class="font-bold text-[#231F20]">#${b.id} • ${b.customerName} ${b.cameraColor ? `(${b.cameraColor})` : ''}</div>
                             <div class="text-gray-700 mt-0.5">รับ: ${b.pickupDate} ${b.pickupTime} → คืน: ${b.returnDate} ${b.returnTime}</div>
                         </div>
-                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#8b2635] text-white">
+                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#6b242c] text-white">
                             ${b.status === 'returned' ? 'คืนแล้ว' : 'จองแล้ว'}
                         </span>
                     </div>
                 `).join('');
             };
 
-            // 4. FIREBASE FIRESTORE REAL-TIME SYNC (jiwliwcamera-ca89d)
+            // 4. FIREBASE FIRESTORE REAL-TIME CROSS-DEVICE SYNC
             function setSyncPill(mode, text) {
                 const dot = byId('live-sync-dot');
                 const label = byId('live-sync-label');
                 const histNote = byId('history-mode-note');
                 if (mode === 'live') {
                     if (dot) dot.className = 'w-2 h-2 rounded-full bg-emerald-500 animate-pulse';
-                    if (label) label.textContent = text || 'ซิงก์คิวแบบเรียลไทม์ข้ามทุกเครื่องแล้ว (jiwliwcamera-ca89d)';
-                    if (histNote) histNote.textContent = 'ซิงก์คิวข้ามทุกเครื่องผ่าน Firestore (jiwliwcamera-ca89d)';
+                    if (label) label.textContent = text || 'ซิงก์คิวแบบเรียลไทม์ข้ามทุกเครื่องผ่าน Firebase แล้ว';
+                    if (histNote) histNote.textContent = 'ซิงก์คิวแบบเรียลไทม์ข้ามทุกเครื่องผ่าน Firebase';
                 } else if (mode === 'fallback') {
                     if (dot) dot.className = 'w-2 h-2 rounded-full bg-amber-400';
                     if (label) label.textContent = text || 'โหมดบันทึกในเครื่อง (พร้อมใช้งานทันที)';
-                    if (histNote) histNote.textContent = 'บันทึกในเครื่อง (รอเชื่อมต่อ Firestore)';
+                    if (histNote) histNote.textContent = 'โหมดบันทึกในเครื่อง (พร้อมใช้งานทันที)';
                 } else {
                     if (dot) dot.className = 'w-2 h-2 rounded-full bg-rose-400 animate-ping';
-                    if (label) label.textContent = text || 'กำลังเชื่อมต่อ Firebase Firestore (jiwliwcamera-ca89d)...';
+                    if (label) label.textContent = text || 'กำลังเชื่อมต่อ Firebase Firestore...';
                 }
             }
 
@@ -1454,7 +1458,7 @@
             };
 
             async function initFirestoreRealtime(isManual = false) {
-                setSyncPill('connecting', 'กำลังเชื่อมต่อ Firebase Firestore (jiwliwcamera-ca89d)...');
+                setSyncPill('connecting', 'กำลังเชื่อมต่อ Firebase Firestore...');
                 try {
                     const appMod = await import('https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js');
                     const authMod = await import('https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js');
@@ -1470,7 +1474,7 @@
                         onSnapshot: fsMod.onSnapshot
                     };
 
-                    const app = appMod.initializeApp(FIREBASE_CONFIG, 'phongpoy-rental-live-sync');
+                    const app = appMod.initializeApp(FIREBASE_CONFIG, 'phongpoy-rental-sync-app');
                     const auth = authMod.getAuth(app);
                     fbDb = fsMod.getFirestore(app);
 
@@ -1480,7 +1484,7 @@
 
                     fbCol = fbSdk.collection(fbDb, FIRESTORE_COLLECTION);
                     isCloudSyncReady = true;
-                    setSyncPill('live', 'ซิงก์คิวแบบเรียลไทม์ข้ามทุกเครื่องแล้ว (jiwliwcamera-ca89d)');
+                    setSyncPill('live', 'ซิงก์คิวแบบเรียลไทม์ข้ามทุกเครื่องผ่าน Firebase แล้ว');
 
                     if (unsubBookings) unsubBookings();
 
@@ -1498,7 +1502,7 @@
                             bookings = list;
                             saveLocalFallback();
                             refreshAllViews();
-                            if (isManual) showToast('ซิงก์คิวเรียลไทม์สำเร็จแล้ว ✨');
+                            if (isManual) showToast('ซิงก์คิวข้ามเครื่องสำเร็จแล้ว ✨');
                         },
                         () => {
                             isCloudSyncReady = false;
@@ -1577,9 +1581,9 @@
 
                 const colorTxt = b.cameraColor ? ` (${b.cameraColor})` : '';
                 box.innerHTML = `
-                    <div class="flex items-center justify-between border-b border-[#8b2635]/30 pb-2">
-                        <span class="font-bold text-[#8b2635]">รหัสคิว: #${b.id}</span>
-                        <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#8b2635] text-white">ยืนยันคิวแล้ว</span>
+                    <div class="flex items-center justify-between border-b border-[#6b242c]/30 pb-2">
+                        <span class="font-bold text-[#6b242c]">รหัสคิว: #${b.id}</span>
+                        <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#6b242c] text-white">ยืนยันคิวแล้ว</span>
                     </div>
                     <div class="space-y-1 text-[#231F20]">
                         <div><b>รุ่นกล้อง:</b> ${b.cameraName}${colorTxt} • ${b.packageLabel}</div>
@@ -1592,7 +1596,7 @@
                         <div><b>💳 มัดจำ:</b> ${b.depositStatus || '-'}</div>
                         ${b.note ? `<div><b>📝 หมายเหตุ:</b> ${b.note}</div>` : ''}
                     </div>
-                    <div class="pt-2 border-t border-[#8b2635]/30 flex items-center justify-between font-bold text-base text-[#8b2635]">
+                    <div class="pt-2 border-t border-[#6b242c]/30 flex items-center justify-between font-bold text-base text-[#6b242c]">
                         <span>ยอดค่าเช่าประเมิน</span>
                         <span>${Number(b.price).toLocaleString()} ฿</span>
                     </div>
@@ -1661,7 +1665,7 @@
                     box.innerHTML = `
                         <div class="text-center py-10 space-y-2">
                             <div class="text-3xl">🎀</div>
-                            <div class="text-sm font-bold text-[#8b2635]">ยังไม่มีประวัติการจองคิว</div>
+                            <div class="text-sm font-bold text-[#6b242c]">ยังไม่มีประวัติการจองคิว</div>
                             <button type="button" onclick="window.switchTab('booking')"
                                 class="mt-2 px-5 py-2 rounded-full btn-burgundy text-xs font-bold cursor-pointer">
                                 ไปจองคิวกล้องเลย
@@ -1679,13 +1683,13 @@
                         : `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-300">จองคิวแล้ว</span>`;
 
                     return `
-                        <div class="p-4 rounded-2xl bg-[#fff9f2] border-2 border-[#8b2635]/35 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <div class="p-4 rounded-2xl bg-[#fff9f2] border-2 border-[#6b242c]/35 flex flex-col md:flex-row md:items-center justify-between gap-4">
                             <div class="space-y-1 text-xs sm:text-sm">
                                 <div class="flex flex-wrap items-center gap-2">
-                                    <span class="font-bold text-[#8b2635]">#${b.id}</span>
+                                    <span class="font-bold text-[#6b242c]">#${b.id}</span>
                                     <span class="font-bold text-[#231F20]">${b.cameraName}${b.cameraColor ? ` (${b.cameraColor})` : ''}</span>
                                     ${stBadge}
-                                    <span class="text-xs font-semibold text-[#8b2635]">${b.packageLabel} • ${Number(b.price).toLocaleString()} ฿</span>
+                                    <span class="text-xs font-semibold text-[#6b242c]">${b.packageLabel} • ${Number(b.price).toLocaleString()} ฿</span>
                                 </div>
                                 <div class="text-xs text-gray-700">
                                     📥 รับ: <b>${b.pickupDate} ${b.pickupTime}</b> → 📤 คืน: <b>${b.returnDate} ${b.returnTime}</b>
@@ -1756,9 +1760,9 @@
                     <div class="space-y-2">
                         ${options.map(o => `
                             <button type="button" onclick="window.showQuizChoice('${o.id}')"
-                                class="w-full p-3 rounded-2xl bg-[#fff9f2] hover:bg-rose-50 border-2 border-[#8b2635]/35 text-left cursor-pointer">
+                                class="w-full p-3 rounded-2xl bg-[#fff9f2] hover:bg-rose-50 border-2 border-[#6b242c]/35 text-left cursor-pointer">
                                 <div class="text-xs sm:text-sm font-bold text-[#231F20]">${o.title}</div>
-                                <div class="text-[11px] font-semibold text-[#8b2635]">${o.sub} • 1D ${getCameraById(o.id).rates['1d']} ฿</div>
+                                <div class="text-[11px] font-semibold text-[#6b242c]">${o.sub} • 1D ${getCameraById(o.id).rates['1d']} ฿</div>
                             </button>
                         `).join('')}
                     </div>
@@ -1771,7 +1775,7 @@
                 const body = byId('quiz-body');
                 if (!body || !cam) return;
                 body.innerHTML = `
-                    <div class="pink-stripes-sm rounded-2xl border-2 border-[#8b2635] p-4 text-center space-y-3">
+                    <div class="pink-stripes-sm rounded-2xl border-2 border-[#6b242c] p-4 text-center space-y-3">
                         <div class="retro-pill inline-block px-4 py-1 text-xs font-bold">${cam.name}</div>
                         <div>${renderCameraSvg(cam)}</div>
                         <div class="retro-card p-3 space-y-1">
